@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>志愿报名 - 健康公益宣传网</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="header">
+    <div class="container header-inner clearfix">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="健康公益标志">
+        <div class="logo-text">
+          <h1>健康公益宣传网</h1>
+          <p>传播健康知识 · 倡导公益行动 · 守护美好生活</p>
+        </div>
+      </a>
+      <div class="header-right">公益热线：<span>400-800-2026</span></div>
+    </div>
+  </div>
+
+  <div class="nav">
+    <div class="container">
+      <ul class="nav-list clearfix">
+        <li><a href="index.html">首页</a></li>
+        <li class="has-sub">
+          <a href="knowledge.html">健康科普 <span class="arrow">▼</span></a>
+          <ul class="submenu">
+            <li><a href="diet.html">饮食健康</a></li>
+            <li><a href="exercise.html">运动健身</a></li>
+            <li><a href="mental.html">心理健康</a></li>
+          </ul>
+        </li>
+        <li class="active"><a href="volunteer.html">公益行动</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">首页</a> &gt; <a href="volunteer.html">公益行动</a> &gt; 志愿报名</div>
+      <h2 class="page-title">志愿者报名表</h2>
+
+      <div class="form-wrap">
+        <h2>加入健康公益志愿队</h2>
+        <p class="form-desc">请如实填写以下信息，标有 <span style="color:#c0392b;">*</span> 的为必填项</p>
+
+        <form id="joinForm" action="#" method="post">
+          <div class="form-group">
+            <label for="name">姓名 <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="请输入真实姓名" required>
+          </div>
+
+          <div class="form-group">
+            <label>性别 <span class="req">*</span></label>
+            <div class="radio-group">
+              <label><input type="radio" name="gender" value="男" checked> 男</label>
+              <label><input type="radio" name="gender" value="女"> 女</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">手机号码 <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="便于活动通知" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">电子邮箱</label>
+            <input type="email" id="email" name="email" placeholder="选填">
+          </div>
+
+          <div class="form-group">
+            <label for="city">所在城市</label>
+            <select id="city" name="city">
+              <option value="长沙">长沙</option>
+              <option value="株洲">株洲</option>
+              <option value="湘潭">湘潭</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="interest">意向岗位 <span class="req">*</span></label>
+            <select id="interest" name="interest" required>
+              <option value="">请选择</option>
+              <option value="宣讲">健康知识宣讲</option>
+              <option value="引导">活动现场引导</option>
+              <option value="新媒体">新媒体协助</option>
+              <option value="探访">关爱探访</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>可参与时间</label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="time" value="周末"> 周末</label>
+              <label><input type="checkbox" name="time" value="工作日晚间"> 工作日晚间</label>
+              <label><input type="checkbox" name="time" value="节假日"> 节假日</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">个人简介 / 留言</label>
+            <textarea id="message" name="message" placeholder="可简单介绍特长、志愿经历或想说的话"></textarea>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label>
+              <input type="checkbox" name="agree" required>
+              我已阅读并同意遵守志愿服务相关约定
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">提交报名</button>
+            <button type="reset" class="btn btn-reset">重置</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="container">
+      <div class="footer-inner clearfix">
+        <div class="footer-col">
+          <h4>关于本站</h4>
+          <ul>
+            <li><a href="about.html">项目介绍</a></li>
+            <li><a href="news.html">新闻动态</a></li>
+            <li><a href="join.html">志愿报名</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>健康科普</h4>
+          <ul>
+            <li><a href="diet.html">饮食健康</a></li>
+            <li><a href="exercise.html">运动健身</a></li>
+            <li><a href="mental.html">心理健康</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系方式</h4>
+          <ul>
+            <li>电话：400-800-2026</li>
+            <li>邮箱：health@gongyi.org</li>
+            <li>地址：健康公益服务中心</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Copyright &copy; 2026 健康公益宣传网 · 网页设计与制作基础
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
